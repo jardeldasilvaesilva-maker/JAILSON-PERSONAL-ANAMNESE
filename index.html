@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <meta name="theme-color" content="#0d0d0f" />
   <title>Anamnese — Jailson Silva Personal Trainer</title>
+  <meta name="description" content="Ficha de anamnese online do Jailson Silva Personal Trainer: preencha, assine e envie pelo WhatsApp." />
+  <meta property="og:title" content="Anamnese — Jailson Silva Personal Trainer" />
+  <meta property="og:description" content="Preencha sua ficha de anamnese, assine e envie pelo WhatsApp." />
+  <meta property="og:image" content="assets/logo.webp" />
+  <link rel="icon" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="manifest" href="assets/manifest.webmanifest" />
   <style>
     :root {
       --bg: #0d0d0f;
@@ -109,7 +116,9 @@
 
     .hero-logo {
       width: 100%;
-      max-width: 390px;
+      max-width: 340px;
+      border-radius: 18px;
+      box-shadow: 0 18px 40px rgba(0,0,0,.55);
       height: auto;
       margin: 4px auto 8px;
       display: block;
@@ -657,7 +666,7 @@
   <header class="app-header">
     <div class="brand">
       <div>
-        <div class="brand-title">ANAMNESE <span class="red">JAILSON SILVA</span> PERSONAL</div>
+        <div class="brand-title">ANAMNESE <span class="red">JAILSON SILVA</span></div>
         <div class="brand-sub" id="headerCref">Bacharel em Educação Física • CREF 8406-G/MA</div>
       </div>
     </div>
@@ -674,197 +683,7 @@
   <main class="container">
     <!-- Cartão principal com a Logo 3D fixa -->
     <section class="hero-card">
-      <!-- SVG 3D Fiel à Imagem: Capacete Espartano Vermelho + Halter Cromado + JAILSON SILVA PERSONAL TRAINER -->
-      <svg id="heroLogoSvg" class="hero-logo" viewBox="0 0 640 285" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Jailson Silva Personal Trainer">
-        <defs>
-          <!-- Barra cromada horizontal -->
-          <linearGradient id="chromeBar" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stop-color="#090d16" />
-            <stop offset="22%" stop-color="#ffffff" />
-            <stop offset="44%" stop-color="#cbd5e1" />
-            <stop offset="65%" stop-color="#1e293b" />
-            <stop offset="86%" stop-color="#94a3b8" />
-            <stop offset="100%" stop-color="#020617" />
-          </linearGradient>
-
-          <!-- Anilhas prateadas/pretas 3D -->
-          <linearGradient id="plateChrome" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stop-color="#090d16" />
-            <stop offset="14%" stop-color="#94a3b8" />
-            <stop offset="27%" stop-color="#ffffff" />
-            <stop offset="45%" stop-color="#334155" />
-            <stop offset="56%" stop-color="#090d16" />
-            <stop offset="82%" stop-color="#1e293b" />
-            <stop offset="93%" stop-color="#64748b" />
-            <stop offset="100%" stop-color="#020617" />
-          </linearGradient>
-
-          <!-- Capacete Espartano Vermelho 3D -->
-          <linearGradient id="helmetRed3D" x1="15%" y1="0%" x2="85%" y2="100%">
-            <stop offset="0%" stop-color="#ff6b6b" />
-            <stop offset="25%" stop-color="#ef4444" />
-            <stop offset="56%" stop-color="#dc2626" />
-            <stop offset="86%" stop-color="#991b1b" />
-            <stop offset="100%" stop-color="#450a0a" />
-          </linearGradient>
-
-          <!-- Reflexo superior curvo -->
-          <linearGradient id="helmetGloss" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.78" />
-            <stop offset="55%" stop-color="#fecaca" stop-opacity="0.2" />
-            <stop offset="100%" stop-color="#ef4444" stop-opacity="0" />
-          </linearGradient>
-
-          <!-- Bisel interno do capacete -->
-          <linearGradient id="helmetBevel" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#fca5a5" />
-            <stop offset="50%" stop-color="#b91c1c" />
-            <stop offset="100%" stop-color="#450a0a" />
-          </linearGradient>
-
-          <!-- Letras JAILSON (Vermelho 3D) -->
-          <linearGradient id="jailsonRed3D" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stop-color="#ff7b7b" />
-            <stop offset="28%" stop-color="#ef4444" />
-            <stop offset="52%" stop-color="#b91c1c" />
-            <stop offset="88%" stop-color="#7f1d1d" />
-            <stop offset="100%" stop-color="#450a0a" />
-          </linearGradient>
-
-          <!-- Letras SILVA (Preto/Grafite Metálico 3D) -->
-          <linearGradient id="silvaSilver3D" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stop-color="#f1f5f9" />
-            <stop offset="28%" stop-color="#64748b" />
-            <stop offset="52%" stop-color="#1e293b" />
-            <stop offset="88%" stop-color="#0f172a" />
-            <stop offset="100%" stop-color="#020617" />
-          </linearGradient>
-
-          <!-- Subtítulo PERSONAL TRAINER -->
-          <linearGradient id="subTrainer3D" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stop-color="#ffffff" />
-            <stop offset="50%" stop-color="#94a3b8" />
-            <stop offset="100%" stop-color="#334155" />
-          </linearGradient>
-
-          <filter id="logoShadow" x="-10%" y="-10%" width="120%" height="125%">
-            <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.85" />
-          </filter>
-        </defs>
-
-        <g filter="url(#logoShadow)">
-          <!-- Barra cromada atravessando o emblema -->
-          <rect x="148" y="83" width="344" height="16" rx="4" fill="url(#chromeBar)" stroke="#020617" stroke-width="2.5" />
-
-          <!-- Halter Esquerdo (3 anilhas escalonadas + ponta cromada) -->
-          <g>
-            <path d="M134 83 C123 83, 123 99, 134 99 L145 99 L145 83 Z" fill="url(#chromeBar)" stroke="#020617" stroke-width="2.5" />
-            <rect x="144" y="57" width="16" height="68" rx="6" fill="url(#plateChrome)" stroke="#020617" stroke-width="2.6" />
-            <line x1="149" y1="61" x2="149" y2="121" stroke="#ffffff" stroke-width="1.3" opacity="0.6" />
-            <rect x="160" y="45" width="21" height="92" rx="7" fill="url(#plateChrome)" stroke="#020617" stroke-width="2.8" />
-            <line x1="166" y1="49" x2="166" y2="133" stroke="#ffffff" stroke-width="1.5" opacity="0.65" />
-            <rect x="181" y="33" width="32" height="116" rx="9" fill="url(#plateChrome)" stroke="#020617" stroke-width="3" />
-            <line x1="189" y1="38" x2="189" y2="144" stroke="#ffffff" stroke-width="2.2" opacity="0.7" />
-          </g>
-
-          <!-- Halter Direito (espelhado exato) -->
-          <g>
-            <rect x="427" y="33" width="32" height="116" rx="9" fill="url(#plateChrome)" stroke="#020617" stroke-width="3" />
-            <line x1="435" y1="38" x2="435" y2="144" stroke="#ffffff" stroke-width="2.2" opacity="0.7" />
-            <rect x="459" y="45" width="21" height="92" rx="7" fill="url(#plateChrome)" stroke="#020617" stroke-width="2.8" />
-            <line x1="465" y1="49" x2="465" y2="133" stroke="#ffffff" stroke-width="1.5" opacity="0.65" />
-            <rect x="480" y="57" width="16" height="68" rx="6" fill="url(#plateChrome)" stroke="#020617" stroke-width="2.6" />
-            <line x1="485" y1="61" x2="485" y2="121" stroke="#ffffff" stroke-width="1.3" opacity="0.6" />
-            <path d="M506 83 C517 83, 517 99, 506 99 L495 99 L495 83 Z" fill="url(#chromeBar)" stroke="#020617" stroke-width="2.5" />
-          </g>
-
-          <!-- Capacete Espartano Vermelho Central -->
-          <g>
-            <path d="M308 13
-                     C276 20, 256 44, 255 77
-                     L254 114
-                     L299 166
-                     L303 166
-                     L303 114
-                     L275 96
-                     L275 78
-                     L311 78
-                     L311 114
-                     L320 124
-                     L329 114
-                     L329 78
-                     L365 78
-                     L365 96
-                     L337 114
-                     L337 166
-                     L341 166
-                     L386 114
-                     L385 77
-                     C384 44, 364 20, 332 13
-                     L328 32
-                     L312 32
-                     Z"
-                  fill="url(#helmetRed3D)" stroke="#090d16" stroke-width="4" stroke-linejoin="round" />
-
-            <path d="M307 18
-                     C280 25, 261 47, 260 77
-                     L259 112
-                     L298 157
-                     L298 117
-                     L270 99
-                     L270 73
-                     L316 73
-                     L316 112
-                     L320 117
-                     L324 112
-                     L324 73
-                     L370 73
-                     L370 99
-                     L342 117
-                     L342 157
-                     L381 112
-                     L380 77
-                     C379 47, 360 25, 333 18
-                     L331 37
-                     L309 37
-                     Z"
-                  fill="none" stroke="url(#helmetBevel)" stroke-width="2.2" stroke-linejoin="round" />
-
-            <path d="M266 66
-                     C269 40, 286 24, 305 20
-                     L308 39
-                     L332 39
-                     L335 20
-                     C354 24, 371 40, 374 66
-                     C350 56, 290 56, 266 66 Z"
-                  fill="url(#helmetGloss)" />
-          </g>
-
-          <!-- Texto principal 3D: JAILSON SILVA -->
-          <text x="320" y="232" text-anchor="middle"
-            font-family="'Arial Black', 'Impact', sans-serif" font-weight="900" font-size="60" letter-spacing="1.5"
-            fill="#020617" stroke="#020617" stroke-width="8" stroke-linejoin="round">
-            JAILSON SILVA
-          </text>
-          <text x="320" y="229" text-anchor="middle"
-            font-family="'Arial Black', 'Impact', sans-serif" font-weight="900" font-size="60" letter-spacing="1.5"
-            stroke="#ffffff" stroke-width="0.8" stroke-opacity="0.4">
-            <tspan fill="url(#jailsonRed3D)">JAILSON </tspan><tspan fill="url(#silvaSilver3D)">SILVA</tspan>
-          </text>
-
-          <!-- Subtítulo: PERSONAL TRAINER -->
-          <text x="320" y="269" text-anchor="middle"
-            font-family="'Arial Black', sans-serif" font-weight="900" font-size="25" letter-spacing="4"
-            fill="#020617" stroke="#020617" stroke-width="5" stroke-linejoin="round">
-            PERSONAL TRAINER
-          </text>
-          <text x="320" y="267" text-anchor="middle"
-            font-family="'Arial Black', sans-serif" font-weight="900" font-size="25" letter-spacing="4"
-            fill="url(#subTrainer3D)">
-            PERSONAL TRAINER
-          </text>
-        </g>
-      </svg>
+      <img id="heroLogoImg" class="hero-logo" src="assets/logo.webp" alt="Jailson Silva Personal Trainer — capacete espartano" />
 
       <div class="hero-credentials">Bacharel em Educação Física • Personal Trainer • Corredor de rua amador</div>
 
@@ -1084,7 +903,7 @@
 
         <div class="card">
           <h3 class="card-title">Resumo & Compartilhamento</h3>
-          <p class="card-desc">Salve a ficha no aparelho, baixe/imprima em PDF ou envie direto no WhatsApp do Personal (<strong id="summaryTargetPhone">(99) 99198-1008</strong>).</p>
+          <p class="card-desc">🔒 Seus dados ficam salvos só neste aparelho e vão para o Personal apenas quando você enviar. Salve a ficha, baixe em PDF ou envie direto no WhatsApp do Personal (<strong id="summaryTargetPhone">(99) 99198-1008</strong>).</p>
 
           <div class="summary-box" id="summaryPreview">Preencha os campos para visualizar o resumo completo.</div>
 
@@ -1118,6 +937,7 @@
       <div class="action-grid" style="margin-top:14px;">
         <button type="button" class="btn btn-secondary" id="btnNewFicha">➕ Nova Ficha Limpa</button>
         <button type="button" class="btn btn-secondary" id="btnExportJson">⬇️ Exportar Backup (.json)</button>
+        <button type="button" class="btn btn-secondary" id="btnEraseData" style="color:#f87171;">🗑️ Apagar meus dados deste aparelho</button>
       </div>
     </div>
   </div>
@@ -1433,6 +1253,22 @@
         showToast('Assinatura limpa');
       });
 
+
+      function validateStep(step){
+        const panel=document.querySelectorAll('.step-panel')[step]; if(!panel) return true;
+        for(const el of panel.querySelectorAll('[required]')){
+          if(!String(el.value||'').trim()){ el.focus(); el.style.outline='2px solid #dc2626'; showToast('Preencha os campos obrigatórios (*) desta etapa.'); return false; }
+          el.style.outline='';
+        }
+        if(step===0){ const tel=document.getElementById('whatsapp'); if(tel && tel.value.replace(/\D/g,'').length<10){ tel.focus(); showToast('Informe um WhatsApp válido com DDD.'); return false; } }
+        return true;
+      }
+      function validateFinal(){
+        for(let i=0;i<totalSteps-1;i++){ if(!validateStep(i)){ goToStep(i); return false; } }
+        if(singleChoices['termoAceito']!=='SIM'){ showToast('Aceite o termo de declaração para finalizar.'); return false; }
+        if(!hasSignature){ showToast('Assine no quadro de assinatura para finalizar.'); return false; }
+        return true;
+      }
       function goToStep(step) {
         currentStep = Math.max(0, Math.min(totalSteps - 1, step));
         document.querySelectorAll('.step-panel').forEach((p, idx) => {
@@ -1475,14 +1311,14 @@
       document.getElementById('btnPrev').addEventListener('click', () => goToStep(currentStep - 1));
       document.getElementById('btnNext').addEventListener('click', () => {
         if (currentStep === totalSteps - 1) {
-          saveCurrentFicha();
-        } else {
+          if(validateFinal()) saveCurrentFicha();
+        } else if (validateStep(currentStep)) {
           goToStep(currentStep + 1);
         }
       });
 
       document.querySelectorAll('.step-pill').forEach(pill => {
-        pill.addEventListener('click', () => goToStep(Number(pill.dataset.step)));
+        pill.addEventListener('click', () => { const t=Number(pill.dataset.step); if(t>currentStep && !validateStep(currentStep)) return; goToStep(t); });
       });
 
       function collectData() {
@@ -1780,14 +1616,7 @@
         return parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : escapeHtml(value);
       }
 
-      function getPrintLogoDataUrl() {
-        const svg = document.getElementById('heroLogoSvg');
-        if (!svg) return '';
-        const clone = svg.cloneNode(true);
-        clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
-        const markup = new XMLSerializer().serializeToString(clone);
-        return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(markup)}`;
-      }
+      function getPrintLogoDataUrl() { return 'assets/logo.webp'; }
 
       function buildPrintReport() {
         const d = collectData();
@@ -1890,7 +1719,7 @@
       });
 
       // ✅ VERSÃO CORRIGIDA PARA iOS E ANDROID: usa tag <a> em vez de window.open
-      document.getElementById('btnSendWhatsApp').addEventListener('click', () => {
+      document.getElementById('btnSendWhatsApp').addEventListener('click', () => { if(!validateFinal()) return;
         const d = collectData();
         const cfg = getConfig();
         const phone = normalizeWhatsAppWaMe(cfg.whatsapp);
@@ -2018,6 +1847,13 @@
         renderSummary();
       }
     })();
-  </script>
+  
+      document.getElementById('btnEraseData')?.addEventListener('click', () => {
+        if(!confirm('Apagar rascunho e fichas salvas neste aparelho?')) return;
+        Object.keys(localStorage).filter(k=>k.startsWith('anamnese_js_')).forEach(k=>localStorage.removeItem(k));
+        showToast('Dados apagados deste aparelho.'); updateSavedBadge(); renderSavedList();
+      });
+      if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js').catch(()=>{}); }
+</script>
 </body>
 </html>
