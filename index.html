@@ -909,7 +909,7 @@
 
           <div class="action-grid">
             <button type="button" class="btn btn-secondary" id="btnSaveFicha">💾 Salvar Ficha</button>
-            <button type="button" class="btn btn-secondary" id="btnPrintPdf">📄 Gerar / Salvar PDF</button>
+            <button type="button" class="btn btn-secondary" id="btnPrintPdf2">📄 Encaminhar PDF pelo WhatsApp</button>
             <button type="button" class="btn btn-green" id="btnSendWhatsApp">📲 Enviar no WhatsApp</button>
             <button type="button" class="btn btn-green" id="btnSharePdfWhats">📄 Encaminhar PDF pelo WhatsApp</button>
             <button type="button" class="btn btn-secondary" id="btnCopyText">📋 Copiar Resumo</button>
@@ -1878,7 +1878,7 @@
         pdf+='trailer\n<< /Size '+(objs.length+1)+' /Root '+catalog+' 0 R >>\nstartxref\n'+xref+'\n%%EOF';
         return new Blob([pdf],{type:'application/pdf'});
       }
-      document.getElementById('btnSharePdfWhats')?.addEventListener('click', async () => {
+      const sharePdf=async () => {
         if(!validateFinal()) return;
         const d=collectData();
         const file=new File([makePdfBlob(formatTextSummary(d).replace(/\*/g,''))],'anamnese-'+(d.nomeCompleto||'aluno').trim().replace(/\s+/g,'-')+'.pdf',{type:'application/pdf'});
@@ -1888,7 +1888,9 @@
         }
         const a=document.createElement('a'); a.href=URL.createObjectURL(file); a.download=file.name; a.click();
         showToast('PDF baixado. Anexe no WhatsApp do Personal.');
-      });
+      };
+      document.getElementById('btnSharePdfWhats')?.addEventListener('click',sharePdf);
+      document.getElementById('btnPrintPdf2')?.addEventListener('click',sharePdf);
 </script>
 </body>
 </html>
